@@ -34,7 +34,7 @@ if errorlevel 1 (
 echo [INFO] Starting Streamlit at http://localhost:8501 ...
 echo [INFO] Press Ctrl+C in this window to stop.
 echo.
-python -m streamlit run app.py
+python -m streamlit run app.py --browser.gatherUsageStats false
 set EXIT_CODE=%errorlevel%
 if not "%EXIT_CODE%"=="0" (
     echo.
